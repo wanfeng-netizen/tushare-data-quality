@@ -1,0 +1,200 @@
+{
+  "audit_date": "2026-12-01",
+  "status": "OPEN",
+  "provider": "Tushare Pro",
+  "endpoint": "index_daily",
+  "scope": "Historical local snapshot",
+  "index_count": 10,
+  "record_count": 23,
+  "counts": {
+    "OPEN_ABOVE_HIGH": 5,
+    "OPEN_BELOW_LOW": 6,
+    "CLOSE_ABOVE_HIGH": 12
+  },
+  "records": [
+    {
+      "ts_code": "000001.SH",
+      "name": "上证指数",
+      "trade_date": "1993-02-15",
+      "violations": [
+        "OPEN_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "000001.SH",
+      "name": "上证指数",
+      "trade_date": "1995-11-03",
+      "violations": [
+        "OPEN_BELOW_LOW"
+      ]
+    },
+    {
+      "ts_code": "000923.CSI",
+      "name": "公司债指",
+      "trade_date": "2023-08-25",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "000923.CSI",
+      "name": "公司债指",
+      "trade_date": "2024-06-11",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "000923.CSI",
+      "name": "公司债指",
+      "trade_date": "2024-06-12",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "39936201.CNI",
+      "name": "民企100R",
+      "trade_date": "2014-03-19",
+      "violations": [
+        "OPEN_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "39936201.CNI",
+      "name": "民企100R",
+      "trade_date": "2014-04-15",
+      "violations": [
+        "OPEN_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "39936201.CNI",
+      "name": "民企100R",
+      "trade_date": "2014-04-29",
+      "violations": [
+        "OPEN_BELOW_LOW"
+      ]
+    },
+    {
+      "ts_code": "39936201.CNI",
+      "name": "民企100R",
+      "trade_date": "2014-06-17",
+      "violations": [
+        "OPEN_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "39936201.CNI",
+      "name": "民企100R",
+      "trade_date": "2015-02-11",
+      "violations": [
+        "OPEN_BELOW_LOW"
+      ]
+    },
+    {
+      "ts_code": "39936201.CNI",
+      "name": "民企100R",
+      "trade_date": "2015-10-15",
+      "violations": [
+        "OPEN_BELOW_LOW"
+      ]
+    },
+    {
+      "ts_code": "39936201.CNI",
+      "name": "民企100R",
+      "trade_date": "2016-01-18",
+      "violations": [
+        "OPEN_BELOW_LOW"
+      ]
+    },
+    {
+      "ts_code": "39936201.CNI",
+      "name": "民企100R",
+      "trade_date": "2016-05-19",
+      "violations": [
+        "OPEN_BELOW_LOW"
+      ]
+    },
+    {
+      "ts_code": "39943901.CNI",
+      "name": "国证油气R",
+      "trade_date": "2016-05-09",
+      "violations": [
+        "OPEN_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801271.SI",
+      "name": "大类风格-周期",
+      "trade_date": "2014-08-29",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801272.SI",
+      "name": "大类风格-先进制造",
+      "trade_date": "2014-08-29",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801273.SI",
+      "name": "大类风格-消费",
+      "trade_date": "2014-08-29",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801274.SI",
+      "name": "大类风格-医药医疗",
+      "trade_date": "2009-10-30",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801274.SI",
+      "name": "大类风格-医药医疗",
+      "trade_date": "2014-08-29",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801275.SI",
+      "name": "大类风格-科技(TMT)",
+      "trade_date": "2009-10-30",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801275.SI",
+      "name": "大类风格-科技(TMT)",
+      "trade_date": "2014-08-29",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801276.SI",
+      "name": "大类风格-金融地产",
+      "trade_date": "2014-08-29",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    },
+    {
+      "ts_code": "801276.SI",
+      "name": "大类风格-金融地产",
+      "trade_date": "2025-12-12",
+      "violations": [
+        "CLOSE_ABOVE_HIGH"
+      ]
+    }
+  ]
+}
